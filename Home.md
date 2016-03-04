@@ -1,6 +1,6 @@
 Welcome to the method-to-run-a-song-from-a-songlist wiki!
 
-This is a quick method to play a song from a given songlist
+****This is a quick method to play a song from a given songlist****
 
 
 public void run() {
